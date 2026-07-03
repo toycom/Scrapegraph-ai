@@ -37,10 +37,13 @@ cp .env.example .env   # add your OPENAI_API_KEY
 
 ## Usage
 
-1. Fill in `seed_organizations.csv` with real organization homepages you
-   want researched, one per row, categorized as `diaspora_org`,
-   `relocation_agency`, `international_school`, or `parenting_publisher`.
-   The rows shipped in the file are placeholders — replace them.
+1. `seed_organizations.csv` ships with 9 starter candidates (Nigerian
+   diaspora associations in the US/UK/Canada, relocation agencies with
+   family/school-search services, and parenting publishers/blogs),
+   categorized as `diaspora_org`, `relocation_agency`, or
+   `parenting_publisher`. These came from a web search pass, not deep
+   manual vetting — reverify each org's current contact route and
+   partnership fit before outreach, and add more rows as you find them.
 2. Run:
 
    ```bash
